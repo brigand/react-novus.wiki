@@ -1,6 +1,6 @@
 ## Server rendering
 
-The plan is to do a separate build that produces a UMD exposing primary function and secondary functions.
+The plan is to do a separate build that produces a UMD exposing a primary function and secondary functions.
 
 The primary function represents the entire app, either the main component or the router. The secondary functions are a set of user defined components that can be rendered individually.
 
